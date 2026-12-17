@@ -7,6 +7,9 @@ show_sidebar: true
 hide_footer: false
 ---
 
+# 2027
+{% bibliography --query @*[year=2027] %}
+
 # 2026
 {% bibliography --query @*[year=2026] %}
 
