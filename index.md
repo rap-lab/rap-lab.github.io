@@ -55,6 +55,7 @@ These problems arise in **warehouse logistics, manufacturing and search-and-resc
 
 # News
 
+* \[2026.12\] A [paper](https://rap-lab.github.io/documents/publications/2026_TASE_HPPDO_ShizheZhao.pdf) is accepted to TASE. Congratulations to Shizhe!
 * \[2026.12\] A [paper](https://rap-lab.github.io/documents/publications/2026_IJRR_MT-TSP-DR-RunhuiLong.pdf) is accepted to IJRR. Congratulations to Runhui and Lekang!
 * \[2026.11\] A [paper](https://rap-lab.github.io/documents/publications/2026_TRO_HEHA_LongruiYang.pdf) is accepted to TRO. Congratulations to Longrui, Yiyu and Jingfan!
 * \[2026.10\] A [paper](https://rap-lab.github.io/documents/publications/2026_TRO_RPT_YunpengLyu.pdf) is accepted to TRO. Congratulations to Yunpeng!
