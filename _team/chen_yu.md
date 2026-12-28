@@ -1,7 +1,7 @@
 ---
 title: Yu Chen
-subtitle: Staff
-job_title: Staff
+subtitle: PhD@UMD
+job_title: PhD@UMD
 category: alumni 
 # select from lab_head, postdoc, phd_student, master_student, undergraduate, staff, visitor, intern
 layout: product
